@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Raghavi | Digital Portfolio</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>RAGHAVI</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <main>
+        <section id="home">
+            <p>WELCOME TO MY DIGITAL SPACE</p>
+
+            <h1>I'm Raghavi.</h1>
+
+            <h2>Building ideas into reality.</h2>
+
+            <p>Computer Science Engineering Student | Developer | Learner</p>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <h2>Beyond the Screen</h2>
+            <p>A little about me and my journey in technology.</p>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Things I've Built</h2>
+            <p>Exploring ideas, creating projects and solving problems.</p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>My Tech Universe</h2>
+            <p>Learning, experimenting and growing with technology.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Raghavi | Designed with curiosity.</p>
+    </footer>
+
+</body>
+</html>
